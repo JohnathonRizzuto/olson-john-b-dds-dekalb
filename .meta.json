@@ -1,0 +1,15 @@
+{
+  "name": "Dr. John B. Olson, DDS",
+  "town": "DeKalb IL",
+  "type": "dentist",
+  "address": "217 S 3rd St, DeKalb, IL 60115",
+  "phone": "8157582800",
+  "checklistComplete": 5,
+  "outreachEligible": false,
+  "bookingUrl": "",
+  "designNotes": "Basic email-track one-pager (no Canva/Adobe pass). Solid #111a22 bg, #56d6b0 accent, Poppins/Inter. Schema Dentist. Unsplash hero (REPLACE WITH REAL PHOTO). Source: Outscraper task 20260607073014s65.",
+  "researchStartedAt": "2026-06-07T08:10:00Z",
+  "stage1FinishedAt": "2026-06-07T08:15:00Z",
+  "leadSource": "outscraper-20260607073014s65",
+  "ownerEmailNote": "No reliable owner email found (Outscraper contacts enrichment returned mismatched/junk addresses). Walk-in/call lead."
+}
